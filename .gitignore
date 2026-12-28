@@ -1,0 +1,18 @@
+# Environment variables and credentials
+.env
+config.py
+secrets.py
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Virtual environments
+venv/
+.venv/
+
+# IDE settings
+.vscode/
+
+# Logs
+*.log

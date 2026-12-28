@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="500" viewBox="0 0 1000 500">
+<rect width="1000" height="500" rx="16" fill="#171717"/><path d="M0 16Q0 0 16 0H984Q1000 0 1000 16V42H0Z" fill="#292929"/>
+<circle cx="24" cy="21" r="7" fill="#ff6259"/><circle cx="48" cy="21" r="7" fill="#ffbd2e"/><circle cx="72" cy="21" r="7" fill="#28c840"/>
+<text x="500" y="27" fill="#d0d0d0" font-family="Consolas,monospace" font-size="14" text-anchor="middle">Library Management System — Main Menu</text>
+<g font-family="Consolas,monospace" font-size="20">
+<text x="28" y="82" fill="#45d7a1">database connection successful !</text>
+<text x="500" y="120" fill="#ed6ce8" text-anchor="middle">WELCOME TO THE LIBRARY !</text>
+<text x="28" y="160" fill="#45d7a1">main menu</text><text x="28" y="190" fill="#59aaff">please select from the following tasks you would like to perform !</text>
+<text x="28" y="230" fill="#eeeeee">enter <tspan fill="#ffe600">1</tspan>  to view student data</text>
+<text x="28" y="260" fill="#eeeeee">enter <tspan fill="#ffe600">2</tspan>  to view the books data</text>
+<text x="28" y="290" fill="#eeeeee">enter <tspan fill="#ffe600">3</tspan>  to view the data of lend out books</text>
+<text x="28" y="320" fill="#eeeeee">enter <tspan fill="#ffe600">4</tspan>  to update student data</text>
+<text x="28" y="350" fill="#eeeeee">enter <tspan fill="#ffe600">5</tspan>  to update library data</text>
+<text x="28" y="380" fill="#eeeeee">enter <tspan fill="#ffe600">6</tspan>  to update borrowed-book data</text>
+<text x="28" y="410" fill="#eeeeee">enter <tspan fill="#ffe600">7</tspan>  to issue a book     <tspan fill="#ffe600">8</tspan> to return a book</text>
+<text x="28" y="440" fill="#eeeeee">enter <tspan fill="#ffe600">9</tspan>  for records check  <tspan fill="#ffe600">-10</tspan> to exit</text>
+</g></svg>

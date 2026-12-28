@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="760" viewBox="0 0 1000 760">
+<rect width="1000" height="760" rx="16" fill="#171717"/><path d="M0 16Q0 0 16 0H984Q1000 0 1000 16V42H0Z" fill="#292929"/>
+<circle cx="24" cy="21" r="7" fill="#ff6259"/><circle cx="48" cy="21" r="7" fill="#ffbd2e"/><circle cx="72" cy="21" r="7" fill="#28c840"/>
+<text x="500" y="27" fill="#d0d0d0" font-family="Consolas,monospace" font-size="14" text-anchor="middle">Library Management System — Student Records</text>
+<g font-family="Consolas,monospace" font-size="18">
+<text x="28" y="82" fill="#45d7a1">student display menu</text><text x="28" y="112" fill="#59aaff">please select from the following tasks you would like to perform !</text>
+<text x="28" y="150" fill="#eee">1  view all students</text><text x="28" y="178" fill="#eee">2  view all distinct student streams</text><text x="28" y="206" fill="#eee">3  view students with borrowed books</text>
+<text x="28" y="234" fill="#eee">4  view students of a specific stream</text><text x="28" y="262" fill="#eee">5  view students with pending books</text>
+<text x="28" y="290" fill="#eee">6  view students with no pending books</text><text x="28" y="318" fill="#eee">7  search by roll number</text>
+<text x="28" y="346" fill="#eee">8  check student name   9  check student roll</text><text x="28" y="374" fill="#eee">10 view top borrowers</text>
+<text x="28" y="420" fill="#59aaff">all the students in the database currently are as follows :</text>
+<text x="28" y="458" fill="#eee">roll   name                  stream   borrowed   returned   pending</text>
+<g fill="#ffe600">
+<text x="28" y="494">1001   Aarav Sharma          CSE      3          0          3</text>
+<text x="28" y="524">1002   Ananya Das            CSE      3          0          3</text>
+<text x="28" y="554">1003   Rohan Mukherjee       CSE      7          1          6</text>
+<text x="28" y="584">1004   Priya Banerjee        CSE      3          0          3</text>
+<text x="28" y="614">1005   Arjun Roy              CSE      3          0          3</text>
+<text x="28" y="644">1006   Sneha Ghosh            CSE      3          0          3</text>
+<text x="28" y="674">1007   Rahul Sen              CSE      3          0          3</text>
+<text x="28" y="704">1008   Ishita Paul            CSE      3          0          3</text>
+</g></g></svg>

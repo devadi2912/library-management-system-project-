@@ -4,6 +4,17 @@ A menu-driven, command-line Library Management System built with **Python** and 
 
 The current implementation focuses on viewing, searching, filtering, and checking library records. The main menu also outlines the next stage of development: updating records and implementing the complete issue/return workflow.
 
+## Project screenshots
+
+A quick look at the command-line interface and the currently implemented student-record display:
+
+### Main menu
+![Library Management System main menu](assets/screenshots/main-menu.svg)
+
+### Student display and records
+![Student display menu and sample student records](assets/screenshots/student-records.svg)
+
+
 ## Features implemented
 
 ### Student records
@@ -11,7 +22,7 @@ The student display menu currently provides:
 
 - [x] Display all students.
 - [x] Display distinct student streams.
-- [x] List students who have borrowed books, with a user-provided limit.
+- [x] List students who have borrowed books (the menu currently collects a limit; verify the function call uses that value).
 - [x] Filter students by stream.
 - [x] Find students with a specified minimum number of pending books.
 - [x] List students with no pending books.
@@ -32,7 +43,7 @@ The book display module currently provides:
 - [x] Search books by author.
 - [x] Filter books by a price range.
 - [x] Display currently available books.
-- [x] Search for a book by ID (function implemented in the module).
+- [x] Search for a book by ID (function exists in the display module; the current menu branch needs to call it correctly).
 - [x] Search for a book by title.
 - [x] Filter books by an availability threshold.
 - [x] Check whether a book title exists.
@@ -169,8 +180,21 @@ The following operations are listed in `main.py` but are currently placeholders 
 ## Notes and known follow-ups
 
 - The book menu in `main.py` currently has a mismatch between the labels for searching by title and by book ID. The ID-search menu branch should call the existing `fetch_book_by_id()` function; verify and correct the menu mapping.
-- The top-borrowers menu asks for a limit, but the current call uses a fixed value instead of the entered variable. This should be corrected.
+- The top-borrowers menu asks for a limit, but the current call uses a fixed value (`num=4`) instead of the entered variable. Pass the entered value to the function.
 - The current project is a CLI application; a graphical or web interface is not part of the implemented functionality.
+
+
+## Useful links
+
+Add or replace these links as the project grows:
+
+- **GitHub repository:** [Add repository link](#)
+- **Live demo / video walkthrough:** [Add demo link](#)
+- **Project presentation:** [Add presentation link](#)
+- **Project documentation:** [Add documentation link](#)
+- **Database design / ER diagram:** [Add ER diagram link](#)
+- **Development notes:** [Add notes link](#)
+- **Future deployment:** [Add deployment link](#)
 
 ## Project status
 

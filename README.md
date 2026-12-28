@@ -6,14 +6,19 @@ The current implementation focuses on viewing, searching, filtering, and checkin
 
 ## Project screenshots
 
-A quick look at the command-line interface and the currently implemented student-record display:
+The screenshots below are the actual terminal captures stored in `assets/screenshots/` in this repository.
 
 ### Main menu
-![Library Management System main menu](assets/screenshots/main-menu.svg)
+![Library Management System main menu](assets/screenshots/main-menu.png)
 
-### Student display and records
-![Student display menu and sample student records](assets/screenshots/student-records.svg)
+### Student records
+![Student display menu and student records](assets/screenshots/student-records.png)
 
+### Book catalogue
+![Book catalogue output](assets/screenshots/books-catalog.png)
+
+### Available student streams
+![Distinct student streams output](assets/screenshots/distinct-streams.png)
 
 ## Features implemented
 
